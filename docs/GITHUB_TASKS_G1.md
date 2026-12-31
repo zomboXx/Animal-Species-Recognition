@@ -2,6 +2,8 @@
 
 Repo: https://github.com/zomboXx/Animal-Species-Recognition
 
+**Cập nhật bàn giao:** bộ khung Codex đã có trên main, code commit `60a35d0`; đọc README và INTERFACES.md. Ba issue đã được cập nhật đầu nội dung. Không còn chờ Phát cung cấp skeleton/metadata; các mô tả repo trống dưới đây giữ bối cảnh khi mới giao task. Phát tiếp tục CNN, Đại làm preprocessing/LBP, Tín làm UI. Khung chưa phải thuật toán/model hoàn chỉnh hoặc đóng góp cá nhân đã nghiệm thu.
+
 Đã tạo đúng 3 issue theo yêu cầu người dùng. Hạn chung là cuối Ngày 2 của dự án, chưa quy thành ngày lịch. Đây là ba gói công việc đầu tiên của lộ trình bảy ngày, không phải ba gói ôm toàn bộ đồ án. Mỗi issue có checklist thực hiện/nghiệm thu, phần báo cáo, câu hỏi vấn đáp và yêu cầu thời gian thực/minh chứng. Cả ba còn mở; việc tạo issue không chứng minh thành viên đã làm xong task.
 
 | ID | Người phụ trách | Task | Issue | GitHub assignee |

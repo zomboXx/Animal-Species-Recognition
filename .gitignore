@@ -22,3 +22,7 @@ release/
 .env
 .env.*
 !.env.example
+docs/references/
+reports/word/
+artifacts/report_assets/
+reports/planning/archive/

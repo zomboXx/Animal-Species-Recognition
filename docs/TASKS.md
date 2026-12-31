@@ -24,7 +24,7 @@
 
 ## Task đã giao cho đợt đầu — hạn cuối Ngày 2
 
-Ghi chú D1-SCAFFOLD-09: Codex đã tạo bộ khung dùng chung, app tối thiểu và 12 kiểm tra đạt; chưa thực hiện thuật toán/huấn luyện hoặc nghiệm thu thay G1-A/B/C. Xem README, docs/INTERFACES.md và artifacts/evidence/scaffold_checks.json. Đóng gói/publish ghi trong trạng thái và worklog.
+Ghi chú D1-SCAFFOLD-09: Codex đã tạo/push khung lên main (code commit 60a35d0), app tối thiểu, hợp đồng module, config và ZIP; 12 kiểm tra đạt ở workspace lẫn clone mới. Chưa thực hiện thuật toán/huấn luyện hoặc nghiệm thu thay G1-A/B/C. Đã cập nhật đầu 3 issue để bỏ chờ bootstrap. Xem README, docs/INTERFACES.md, artifacts/evidence/scaffold_checks.json, scaffold_handoff.json và scaffold_issue_updates.json.
 
 Ghi chú D1-CLARIFY-08: đã kiểm tra file cục bộ và làm rõ pilot HOG có sẵn khác với bộ khung CNN/hybrid chung chưa được bàn giao. Chưa tạo/push khung mới hoặc thực hiện thay ba task. Minh chứng: `app.py`, `src/animallens/`, `pyproject.toml`, `docs/PROJECT_STATE.md`.
 

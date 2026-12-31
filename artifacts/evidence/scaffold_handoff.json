@@ -1,0 +1,13 @@
+{
+  "verified_at_utc": "2026-12-31T09:29:50.478675+00:00",
+  "repository": "https://github.com/zomboXx/Animal-Species-Recognition",
+  "branch": "main",
+  "scaffold_commit": "60a35d09c5dcab22f41645e6adf6e446005d446c",
+  "remote_head_matches": true,
+  "file_count": 37,
+  "fresh_clone_checks_passed": true,
+  "fresh_clone_environment": "Cloned from public GitHub; PYTHONPATH set to clone/src; dependencies reused from isolated project .venv. Fresh dependency installation and CUDA not tested.",
+  "archive": "release/AnimalLens_starter.zip",
+  "archive_sha256": "35eadb0d30827debab766d8d367cabfb6ef942e98f7081615e9d53805de81a1f",
+  "scope": "Scaffold only. Algorithm stubs intentional; no student task or model quality acceptance."
+}
