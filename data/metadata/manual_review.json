@@ -1,0 +1,30 @@
+{
+  "manifest_version": 2,
+  "records": [
+    {
+      "path": "data/raw/raw-img/cavallo/OIP-HhRJM05RAzMkGshTYEFgKgHaE8.jpeg",
+      "label": "horse",
+      "decision": "Keep the horse-labeled original of the cross-label duplicate photo.",
+      "review_method": "visual inspection in this session"
+    },
+    {
+      "path": "data/raw/raw-img/farfalla/eb35b30729f1073ed1584d05fb1d4e9fe777ead218ac104497f5c97faeebb5bb_640.png",
+      "label": "butterfly",
+      "decision": "Keep: valid black butterfly silhouette with alpha; composite onto white before fingerprinting.",
+      "review_method": "visual inspection in this session"
+    },
+    {
+      "path": "data/raw/raw-img/mucca/OIP-G725phaTAmA_QdNdnqIWTwHaE8.jpeg",
+      "label": "cow",
+      "decision": "Exclude: visually the same horse photo as the horse-folder candidate; wrong cow label.",
+      "review_method": "visual inspection in this session"
+    },
+    {
+      "path": "data/raw/raw-img/ragno/ea35b60c21f4073ed1584d05fb1d4e9fe777ead218ac104497f5c97ca5ecb5b1_640.jpg",
+      "label": "spider",
+      "decision": "Keep: valid spider photo; all-zero difference hash is a collision, not a duplicate.",
+      "review_method": "visual inspection in this session"
+    }
+  ],
+  "alpha_example": "artifacts/evidence/butterfly_alpha_review.png"
+}

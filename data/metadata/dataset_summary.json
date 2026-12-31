@@ -1,0 +1,97 @@
+{
+  "source": "https://www.kaggle.com/datasets/alessiocorrado99/animals10",
+  "seed": 42,
+  "created_at": "2026-12-27T10:02:21.783762+07:00",
+  "original_files": 26179,
+  "clean_images": 26178,
+  "classes": 10,
+  "status_counts": {
+    "valid": 26178,
+    "excluded_wrong_label_duplicate": 1
+  },
+  "formats": {
+    "JPEG": 26128,
+    "PNG": 51
+  },
+  "split_counts": {
+    "train": 18307,
+    "validation": 3941,
+    "test": 3930
+  },
+  "class_split_counts": {
+    "butterfly": {
+      "train": 1476,
+      "validation": 316,
+      "test": 320
+    },
+    "cat": {
+      "train": 1166,
+      "validation": 255,
+      "test": 247
+    },
+    "chicken": {
+      "train": 2168,
+      "validation": 463,
+      "test": 467
+    },
+    "cow": {
+      "train": 1308,
+      "validation": 280,
+      "test": 277
+    },
+    "dog": {
+      "train": 3403,
+      "validation": 727,
+      "test": 733
+    },
+    "elephant": {
+      "train": 1011,
+      "validation": 222,
+      "test": 213
+    },
+    "horse": {
+      "train": 1830,
+      "validation": 399,
+      "test": 394
+    },
+    "sheep": {
+      "train": 1277,
+      "validation": 268,
+      "test": 275
+    },
+    "spider": {
+      "train": 3370,
+      "validation": 724,
+      "test": 727
+    },
+    "squirrel": {
+      "train": 1298,
+      "validation": 287,
+      "test": 277
+    }
+  },
+  "width_range": [
+    60,
+    6720
+  ],
+  "height_range": [
+    57,
+    6000
+  ],
+  "duplicate_candidate_groups_retained": 677,
+  "split_overlap_checks": {
+    "paths": 0,
+    "sha256": 0,
+    "same_dhash_groups": 0
+  },
+  "limitations": [
+    "Difference hashes are candidate fingerprints; no claim all near-duplicates have been found.",
+    "The dataset contains photos and some illustrations; preserve this domain limitation.",
+    "Group-based split ratios are approximate by image count."
+  ],
+  "wall_seconds": 1.232,
+  "manifest_version": 2,
+  "parent_version": "data/metadata/versions/v1",
+  "initial_scan_wall_seconds": 28070.669,
+  "timing_scope": "Version 2 manual-review update only; initial scan wall time includes an unobserved long interval."
+}

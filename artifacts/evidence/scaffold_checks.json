@@ -1,0 +1,21 @@
+{
+  "verified_at_utc": "2026-12-31T09:27:50.216790+00:00",
+  "passed": true,
+  "checks": {
+    "normal_mode_no_fabricated_prediction": true,
+    "fixture_explicitly_identified": true,
+    "rejects_unavailable_with_label": true,
+    "rejects_percentage_as_ratio": true,
+    "four_configs_share_fixed_protocol": true,
+    "manifest_v2_counts": true,
+    "ten_labels_match_mapping": true,
+    "no_path_checksum_group_cross_split": true,
+    "app_initializes_without_torch_or_model": true,
+    "app_empty_upload_handled": true,
+    "ui_fixture_path_labeled": true,
+    "unimplemented_training_exits_nonzero": true
+  },
+  "machine_runtime_seconds": 0.9178714000008767,
+  "validation_method": "Python smoke checks, metadata integrity and Streamlit AppTest; no browser visual inspection",
+  "limitations": "No CNN/LBP algorithm implemented by this scaffold; no torch/CUDA, real training, test-set inference or student readiness verified."
+}

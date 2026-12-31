@@ -1,0 +1,62 @@
+[
+  {
+    "class_id": 0,
+    "source_folder": "farfalla",
+    "label": "butterfly",
+    "label_vi": "Bướm"
+  },
+  {
+    "class_id": 1,
+    "source_folder": "gatto",
+    "label": "cat",
+    "label_vi": "Mèo"
+  },
+  {
+    "class_id": 2,
+    "source_folder": "gallina",
+    "label": "chicken",
+    "label_vi": "Gà"
+  },
+  {
+    "class_id": 3,
+    "source_folder": "mucca",
+    "label": "cow",
+    "label_vi": "Bò"
+  },
+  {
+    "class_id": 4,
+    "source_folder": "cane",
+    "label": "dog",
+    "label_vi": "Chó"
+  },
+  {
+    "class_id": 5,
+    "source_folder": "elefante",
+    "label": "elephant",
+    "label_vi": "Voi"
+  },
+  {
+    "class_id": 6,
+    "source_folder": "cavallo",
+    "label": "horse",
+    "label_vi": "Ngựa"
+  },
+  {
+    "class_id": 7,
+    "source_folder": "pecora",
+    "label": "sheep",
+    "label_vi": "Cừu"
+  },
+  {
+    "class_id": 8,
+    "source_folder": "ragno",
+    "label": "spider",
+    "label_vi": "Nhện"
+  },
+  {
+    "class_id": 9,
+    "source_folder": "scoiattolo",
+    "label": "squirrel",
+    "label_vi": "Sóc"
+  }
+]

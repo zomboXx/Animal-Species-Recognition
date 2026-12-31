@@ -1,0 +1,31 @@
+# Planned settings, not evidence of experiments already run.
+[shared]
+seed = 42
+manifest = "data/metadata/manifest.csv"
+class_mapping = "data/metadata/class_mapping.json"
+backbone = "mobilenet_v2"
+weights = "IMAGENET1K_V2"
+freeze_backbone = true
+image_size = 224
+short_edge = 232
+lbp_points = 8
+lbp_grid = 4
+num_classes = 10
+# Phát verifies these initial head settings with pilot/validation, before test.
+epochs = 10
+batch_size = 64
+optimizer = "Adam"
+learning_rate = 0.001
+
+[runs.T0]
+policy = "P0"
+lbp_radii = []
+[runs.T1]
+policy = "P1"
+lbp_radii = []
+[runs.T2]
+policy = "P1"
+lbp_radii = [1]
+[runs.T3]
+policy = "P1"
+lbp_radii = [1, 2]

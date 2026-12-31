@@ -1,0 +1,11 @@
+﻿label,train,validation,test
+butterfly,1476,316,320
+cat,1166,255,247
+chicken,2168,463,467
+cow,1308,280,277
+dog,3403,727,733
+elephant,1011,222,213
+horse,1830,399,394
+sheep,1277,268,275
+spider,3370,724,727
+squirrel,1298,287,277
