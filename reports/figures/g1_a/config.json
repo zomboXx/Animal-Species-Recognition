@@ -1,0 +1,100 @@
+{
+  "task": "G1-A",
+  "sample": {
+    "path": "data/raw/raw-img/cane/OIP---_cJbI6Ei26w5bW1urHewHaCf.jpeg",
+    "source_folder": "cane",
+    "label": "dog",
+    "label_vi": "Chó",
+    "status": "valid",
+    "width": "300",
+    "height": "101",
+    "format": "JPEG",
+    "sha256": "7fe5ace9db9e1355c794bfe73af66ac528e15451722c3ed23ba2062fc4475648",
+    "dhash": "204264d4f6aa6c46",
+    "error": "",
+    "group_id": "204264d4f6aa6c46",
+    "split": "train",
+    "review_note": ""
+  },
+  "manifest_version": 2,
+  "split_counts": {
+    "validation": 3941,
+    "train": 18307,
+    "test": 3930
+  },
+  "sha256": {
+    "data/metadata/manifest.csv": "8eaf724c1d5a869ea4fbc790dc327ba4d348c3e50ee4cd70704a1b169efecba2",
+    "data/metadata/class_mapping.json": "6dd7867c2b0baf94a291e7511043a96823490ff932674d278c854c748b0e3404",
+    "src/animallens/preprocessing.py": "f65162413ffff0e39065c5d47696ce820a64e5bd971b7c475bd50457be39b52f",
+    "src/animallens/texture.py": "a5563bfa208190d24b5b6306883d4af67f8603b0f41d0fac2c77f675947ca9e6",
+    "scripts/visualize_g1_a.py": "13a65b3df0efd0c42c34019b797cfba8d3cb4929323cdde28ef7e60b923ac299"
+  },
+  "python": "3.12.10",
+  "packages": {
+    "Pillow": "12.3.0",
+    "numpy": "2.5.5",
+    "scikit-image": "0.26.0",
+    "matplotlib": "3.11.2"
+  },
+  "preprocessing": {
+    "exif": true,
+    "alpha_background": "white",
+    "resize": "bilinear",
+    "P0": "stretch 224x224",
+    "P1": "short 232, round, center crop 224x224"
+  },
+  "lbp": {
+    "figure_policy": "P1",
+    "gray": "Pillow L uint8",
+    "method": "uniform",
+    "P": 8,
+    "radii": [
+      [
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "dimensions": [
+      160,
+      320
+    ],
+    "grid": [
+      4,
+      4
+    ],
+    "bins": 10,
+    "border": "reflect",
+    "interpolation": "bilinear",
+    "normalization": "L1 per cell",
+    "order": "radius,row,column,bin",
+    "mean_bin_frequencies": [
+      [
+        0.011419801972806454,
+        0.03796635940670967,
+        0.033302776515483856,
+        0.14002710580825806,
+        0.36344069242477417,
+        0.21691644191741943,
+        0.06732302904129028,
+        0.042490433901548386,
+        0.048329878598451614,
+        0.0387834832072258
+      ],
+      [
+        0.0333426371216774,
+        0.055185746401548386,
+        0.06550940871238708,
+        0.1332310140132904,
+        0.2375238984823227,
+        0.16902503371238708,
+        0.08721300959587097,
+        0.06052694469690323,
+        0.052535075694322586,
+        0.10590720921754837
+      ]
+    ]
+  }
+}
