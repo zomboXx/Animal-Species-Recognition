@@ -32,7 +32,7 @@ Ghi chú D1-CLARIFY-08: đã kiểm tra file cục bộ và làm rõ pilot HOG c
 |---|---|---|---|---|
 | G1-A | Trần Phước Đại | Preprocessing P0/P1 và LBP mẫu; bàn giao preprocessing sớm | Đã tạo issue mở; chưa có minh chứng thực hiện của Đại | [#1](https://github.com/zomboXx/Animal-Species-Recognition/issues/1) |
 | G1-B | Nguyễn Đức Phát | Đưa bộ khung/metadata lên repo sớm; baseline CNN T1 | Đã tạo issue mở, assignee zomboXx; chưa có minh chứng thực hiện của Phát | [#2](https://github.com/zomboXx/Animal-Species-Recognition/issues/2) |
-| G1-C | Lê Cao Việt Tín | Khung UI/schema/protocol ablation, nghiệm thu bằng fixture có nhãn | Đã tạo issue mở; chưa có minh chứng thực hiện của Tín | [#3](https://github.com/zomboXx/Animal-Species-Recognition/issues/3) |
+| G1-C | Lê Cao Việt Tín | Khung UI/schema/protocol ablation, nghiệm thu bằng fixture có nhãn | Đã triển khai code/tài liệu (`app.py`, `docs/ABLATION_PLAN.md`, `scripts/check_g1_c.py`, `reports/member_notes/G1-C_LeCaoVietTin.md`); 12/12 `check_scaffold` + 14/14 `check_g1_c` đạt qua `AppTest`; chờ ảnh chụp trình duyệt + PR review của Phát trước khi đóng issue | [#3](https://github.com/zomboXx/Animal-Species-Recognition/issues/3) |
 
 Phụ thuộc: Phát bàn giao skeleton/metadata/schema đầu #2 -> Đại/Tín làm việc chung repo; Đại giao prepare_view giữa #1 -> Phát chạy baseline chính thức. Phát cài môi trường/trainer và Tín dựng UI song song; không đợi toàn issue khác đóng. Tích hợp model thật/ablation thật thuộc đợt sau. Xem `docs/GITHUB_TASKS_G1.md`.
 

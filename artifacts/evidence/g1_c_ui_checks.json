@@ -1,0 +1,25 @@
+{
+  "verified_at_utc": "2027-01-01T10:59:46.055194+00:00",
+  "task": "G1-C",
+  "owner": "Lê Cao Việt Tín (C)",
+  "passed": true,
+  "checks": {
+    "mapping_has_10_classes": true,
+    "valid_rgba_converted_to_rgb": true,
+    "empty_bytes_rejected": true,
+    "corrupt_bytes_rejected": true,
+    "invalid_prediction_rejected": true,
+    "planned_ablation_dimensions_documented": true,
+    "ui_starts_unavailable": true,
+    "ui_shows_planned_ablation_markdown": true,
+    "ui_empty_upload_warning": true,
+    "ui_missing_bundle_error_handled": true,
+    "ui_unimplemented_load_predictor_handled": true,
+    "ui_fixture_shows_vi_label_and_metrics": true,
+    "ui_renders_real_shape_prediction_and_compare": true,
+    "compare_tab_rejects_fixture_runresult": true
+  },
+  "machine_runtime_seconds": 2.1431893999979366,
+  "validation_method": "Python unit checks + Streamlit AppTest using synthetic/fixture data; no trained CNN or live browser check.",
+  "limitations": "No real trained CNN bundle (waiting for Phát #2) or live browser screenshot yet."
+}
