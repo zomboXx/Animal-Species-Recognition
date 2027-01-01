@@ -73,9 +73,16 @@ Lượt tư vấn sau báo cáo Word làm rõ: DIP gồm cả biểu diễn/trí
 
 Nhật ký ở logs/worklog.jsonl; báo cáo Ngày 1 và lũy kế Tuần 1 ở reports/daily/day_01.md và reports/weekly/week_01.md. Một khoảng wall time dài chưa có quan sát được ghi tại artifacts/evidence/timing_observation.json; không suy ra giờ làm tập trung hoặc giờ công A/B/C từ tổng cửa sổ. Tài liệu tiền kỳ không được gán thời lượng hồi cứu.
 
+## Tình trạng Ngày 2 — cập nhật G1-C
+
+- **G1-C (Lê Cao Việt Tín / issue #3):** Đã hoàn thiện bước triển khai UI Streamlit (`app.py`), tài liệu thiết kế giao thức ablation (`docs/ABLATION_PLAN.md`), script tự kiểm (`scripts/check_g1_c.py`) và ghi chú thành viên (`reports/member_notes/G1-C_LeCaoVietTin.md`).
+  - `app.py` giữ tương thích bộ khung khởi tạo an toàn (`unavailable`), bổ sung mapping nhãn Anh–Việt (`data/metadata/class_mapping.json`), hiển thị `elapsed_ms`/`model_role`, hiển thị đúng `stages` do backend trả về, kết nối sẵn `load_predictor(bundle_path)` có bắt lỗi `NotImplementedError`/thiếu file/bundle lỗi, bắt lỗi file 0 byte / ảnh hỏng / `Prediction` sai hợp đồng, hiển thị đầy đủ các chỉ số `RunResult` `[0, 1]` và bảng cấu hình dự kiến `T0`–`T3`.
+  - Đã tạo `.venv` cục bộ (Python 3.13 trên máy này; liên kết package qua `.venv/Lib/site-packages/animallens.pth` do máy dùng Python 3.13 và chưa cài `setuptools`, không sửa `pyproject.toml`). Đã chạy qua 12/12 kiểm tra `scripts/check_scaffold.py` (`artifacts/evidence/scaffold_checks.json`) và 14/14 kiểm tra `scripts/check_g1_c.py` (`artifacts/evidence/g1_c_ui_checks.json`) qua `AppTest` và dữ liệu mô phỏng.
+  - **Hạn chế / chưa hoàn tất để đóng issue #3:** Chưa chụp ảnh/video trình duyệt trực tiếp; chưa kết nối model CNN thật của Phát (`#2`) hay `prepare_view`/`lbp_features` thật của Đại (`#1`); chưa có nhánh/PR riêng được Phát review (tạo nhánh bị chặn quyền `.git` trong sandbox); cần Tín tự rà lại code, chụp minh chứng trình duyệt và xác nhận khả năng tự giải thích trước khi đóng `#3`.
+
 ## Ưu tiên Ngày 2, chưa thực hiện
 
-1. Đã có tên và phân vai Đại/Phát/Tín; bổ sung MSSV/mốc bảo vệ chính xác khi có, không hỏi lại quỹ giờ. Mỗi người nhận task và tự nghiệm thu phần mình.
+1. Đã có tên và phân vai Đại/Phát/Tín; bổ sung MSSV/mốc bảo vệ chính xác khi có, không hỏi lại quỹ giờ. Mỗi người nhận task và tự nghiệm thu phần mình (hiện G1-A của Đại và G1-B của Phát chưa có đóng góp mới trong repo này; G1-C cần thêm ảnh chụp trình duyệt + PR review).
 2. Dùng phương án v3 làm bản chốt phạm vi: xác nhận phân vai theo người thật/tài nguyên; thực hiện G0 rồi G1 với preprocessing dùng chung, MobileNetV2 frozen và nhánh LBP song song. Nếu cần đổi phạm vi thì ghi quyết định; không cộng thêm toàn bộ thí nghiệm fine-tuning của v2.
 3. Giữ manifest v2 và pilot HOG làm bằng chứng/baseline; chọn tham số và checkpoint bằng validation. Chất lượng/tài nguyên phải dựa trên kết quả thật, không cam kết trước chỉ số cao.
 4. Tiếp tục ảnh trước/sau và nội dung báo cáo. Lấy mẫu trường trước khi khóa hình thức Word.

@@ -1,5 +1,5 @@
 {
-  "verified_at_utc": "2026-12-31T09:27:50.216790+00:00",
+  "verified_at_utc": "2027-01-01T10:59:41.421901+00:00",
   "passed": true,
   "checks": {
     "normal_mode_no_fabricated_prediction": true,
@@ -15,7 +15,7 @@
     "ui_fixture_path_labeled": true,
     "unimplemented_training_exits_nonzero": true
   },
-  "machine_runtime_seconds": 0.9178714000008767,
+  "machine_runtime_seconds": 1.5120875999855343,
   "validation_method": "Python smoke checks, metadata integrity and Streamlit AppTest; no browser visual inspection",
   "limitations": "No CNN/LBP algorithm implemented by this scaffold; no torch/CUDA, real training, test-set inference or student readiness verified."
 }
