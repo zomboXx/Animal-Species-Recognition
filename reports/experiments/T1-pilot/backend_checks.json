@@ -1,0 +1,525 @@
+{
+  "passed": true,
+  "checks": {
+    "trained_backbone_identical_to_pretrained": true,
+    "frozen_eval_no_grad_1280_finite": true,
+    "batchnorm_buffers_unchanged": true,
+    "normalization_exact_and_no_second_resize": true,
+    "normalization_matches_weights_metadata": true,
+    "shared_exif_alpha_input_unmodified": true,
+    "prediction_contract_butterfly": true,
+    "prediction_contract_cat": true,
+    "prediction_contract_chicken": true,
+    "prediction_contract_cow": true,
+    "prediction_contract_dog": true,
+    "prediction_contract_elephant": true,
+    "prediction_contract_horse": true,
+    "prediction_contract_sheep": true,
+    "prediction_contract_spider": true,
+    "prediction_contract_squirrel": true,
+    "direct_vs_loaded_model_consistent": true,
+    "cpu_reload_vs_gpu_validation_consistent": true,
+    "metrics_independently_recomputed": true,
+    "selection_deterministic_and_no_test": true,
+    "checkpoint_selected_by_validation_loss": true,
+    "manifest_and_source_traceable": true,
+    "result_compatible_with_ui_reader": true,
+    "missing_bundle_rejected": true,
+    "corrupt_bundle_rejected": true,
+    "missing_metadata_rejected": true,
+    "invalid_image_rejected": true,
+    "cross_split_leakage_rejected": true,
+    "normalization_mismatch_rejected": true,
+    "preprocessing_mismatch_rejected": true,
+    "ui_import_stays_torch_optional": true,
+    "invalid_training_cli_fails": true,
+    "prediction_cli_utf8_json_when_redirected": true
+  },
+  "check_count": 33,
+  "max_direct_reload_error": 0.0,
+  "max_cpu_gpu_score_error": 4.172325134277344e-07,
+  "machine_runtime_seconds": 17.568038900004467,
+  "examples": [
+    {
+      "path": "data/raw/raw-img/farfalla/OIP-xbHvqxV9bvly5jPWJ7M_hwHaHa.jpeg",
+      "truth": "butterfly",
+      "label": "butterfly",
+      "top_k": [
+        {
+          "label": "butterfly",
+          "score": 0.9863547682762146
+        },
+        {
+          "label": "cat",
+          "score": 0.004262999165803194
+        },
+        {
+          "label": "dog",
+          "score": 0.004115999210625887
+        },
+        {
+          "label": "chicken",
+          "score": 0.002358541823923588
+        },
+        {
+          "label": "sheep",
+          "score": 0.0008267968660220504
+        },
+        {
+          "label": "elephant",
+          "score": 0.0008259316091425717
+        },
+        {
+          "label": "spider",
+          "score": 0.0005730600678361952
+        },
+        {
+          "label": "cow",
+          "score": 0.0004699562268797308
+        },
+        {
+          "label": "squirrel",
+          "score": 0.0001074516840162687
+        },
+        {
+          "label": "horse",
+          "score": 0.00010440220648888499
+        }
+      ],
+      "elapsed_ms": 23.099400001228787
+    },
+    {
+      "path": "data/raw/raw-img/gatto/1423.jpeg",
+      "truth": "cat",
+      "label": "cat",
+      "top_k": [
+        {
+          "label": "cat",
+          "score": 0.9977532029151917
+        },
+        {
+          "label": "dog",
+          "score": 0.0004346036585047841
+        },
+        {
+          "label": "horse",
+          "score": 0.0003777733363676816
+        },
+        {
+          "label": "squirrel",
+          "score": 0.00034552873694337904
+        },
+        {
+          "label": "butterfly",
+          "score": 0.0002665662905201316
+        },
+        {
+          "label": "chicken",
+          "score": 0.0002639936574269086
+        },
+        {
+          "label": "cow",
+          "score": 0.00025210180319845676
+        },
+        {
+          "label": "elephant",
+          "score": 0.00012868797057308257
+        },
+        {
+          "label": "spider",
+          "score": 9.457172563998029e-05
+        },
+        {
+          "label": "sheep",
+          "score": 8.294572035083547e-05
+        }
+      ],
+      "elapsed_ms": 21.59820000815671
+    },
+    {
+      "path": "data/raw/raw-img/gallina/941.jpeg",
+      "truth": "chicken",
+      "label": "chicken",
+      "top_k": [
+        {
+          "label": "chicken",
+          "score": 0.9704271554946899
+        },
+        {
+          "label": "squirrel",
+          "score": 0.005304636433720589
+        },
+        {
+          "label": "sheep",
+          "score": 0.0044581168331205845
+        },
+        {
+          "label": "cow",
+          "score": 0.0042494600638747215
+        },
+        {
+          "label": "cat",
+          "score": 0.003816500073298812
+        },
+        {
+          "label": "dog",
+          "score": 0.0036172494292259216
+        },
+        {
+          "label": "spider",
+          "score": 0.002733748173341155
+        },
+        {
+          "label": "butterfly",
+          "score": 0.00255527812987566
+        },
+        {
+          "label": "horse",
+          "score": 0.0021550829987972975
+        },
+        {
+          "label": "elephant",
+          "score": 0.0006829047342762351
+        }
+      ],
+      "elapsed_ms": 23.01879999868106
+    },
+    {
+      "path": "data/raw/raw-img/mucca/OIP-wVrvFhWSPtYijQnLY2xmvQHaFS.jpeg",
+      "truth": "cow",
+      "label": "cow",
+      "top_k": [
+        {
+          "label": "cow",
+          "score": 0.8391490578651428
+        },
+        {
+          "label": "horse",
+          "score": 0.14085620641708374
+        },
+        {
+          "label": "sheep",
+          "score": 0.009844555519521236
+        },
+        {
+          "label": "dog",
+          "score": 0.003525822190567851
+        },
+        {
+          "label": "butterfly",
+          "score": 0.0019300013082101941
+        },
+        {
+          "label": "chicken",
+          "score": 0.00191405788064003
+        },
+        {
+          "label": "spider",
+          "score": 0.0009040770819410682
+        },
+        {
+          "label": "elephant",
+          "score": 0.0007788013899698853
+        },
+        {
+          "label": "cat",
+          "score": 0.0007169197197072208
+        },
+        {
+          "label": "squirrel",
+          "score": 0.00038053173921070993
+        }
+      ],
+      "elapsed_ms": 20.315200003096834
+    },
+    {
+      "path": "data/raw/raw-img/cane/OIP-ch2g1R6iveCrvmYKFmNQ2AHaFk.jpeg",
+      "truth": "dog",
+      "label": "dog",
+      "top_k": [
+        {
+          "label": "dog",
+          "score": 0.8451259732246399
+        },
+        {
+          "label": "horse",
+          "score": 0.09913700073957443
+        },
+        {
+          "label": "cow",
+          "score": 0.0202118381857872
+        },
+        {
+          "label": "cat",
+          "score": 0.012120108120143414
+        },
+        {
+          "label": "squirrel",
+          "score": 0.008284864947199821
+        },
+        {
+          "label": "spider",
+          "score": 0.006190566811710596
+        },
+        {
+          "label": "butterfly",
+          "score": 0.0027920184656977654
+        },
+        {
+          "label": "elephant",
+          "score": 0.0020757534075528383
+        },
+        {
+          "label": "chicken",
+          "score": 0.0020757040474563837
+        },
+        {
+          "label": "sheep",
+          "score": 0.0019861701875925064
+        }
+      ],
+      "elapsed_ms": 30.90459998929873
+    },
+    {
+      "path": "data/raw/raw-img/elefante/eb35b00e2bfd003ed1584d05fb1d4e9fe777ead218ac104497f5c978a4efbcb0_640.jpg",
+      "truth": "elephant",
+      "label": "elephant",
+      "top_k": [
+        {
+          "label": "elephant",
+          "score": 0.9801848530769348
+        },
+        {
+          "label": "cat",
+          "score": 0.0040306346490979195
+        },
+        {
+          "label": "butterfly",
+          "score": 0.0026859662029892206
+        },
+        {
+          "label": "dog",
+          "score": 0.0025277126114815474
+        },
+        {
+          "label": "chicken",
+          "score": 0.0024609584361314774
+        },
+        {
+          "label": "sheep",
+          "score": 0.002262936672195792
+        },
+        {
+          "label": "horse",
+          "score": 0.0019059826154261827
+        },
+        {
+          "label": "cow",
+          "score": 0.0016012601554393768
+        },
+        {
+          "label": "squirrel",
+          "score": 0.0012576450826600194
+        },
+        {
+          "label": "spider",
+          "score": 0.001082023372873664
+        }
+      ],
+      "elapsed_ms": 29.98469999874942
+    },
+    {
+      "path": "data/raw/raw-img/cavallo/OIP-bQK54WK8eCI60ezA8-06GwHaF1.jpeg",
+      "truth": "horse",
+      "label": "horse",
+      "top_k": [
+        {
+          "label": "horse",
+          "score": 0.916240930557251
+        },
+        {
+          "label": "cow",
+          "score": 0.06547050923109055
+        },
+        {
+          "label": "elephant",
+          "score": 0.004035000689327717
+        },
+        {
+          "label": "dog",
+          "score": 0.003081203205510974
+        },
+        {
+          "label": "sheep",
+          "score": 0.002781471237540245
+        },
+        {
+          "label": "butterfly",
+          "score": 0.0027146735228598118
+        },
+        {
+          "label": "spider",
+          "score": 0.0026146976742893457
+        },
+        {
+          "label": "squirrel",
+          "score": 0.001293483772315085
+        },
+        {
+          "label": "chicken",
+          "score": 0.0010173630435019732
+        },
+        {
+          "label": "cat",
+          "score": 0.0007506620604544878
+        }
+      ],
+      "elapsed_ms": 27.345700000296347
+    },
+    {
+      "path": "data/raw/raw-img/pecora/OIP-rSxnaCwQ5SZ7TIyo2x8L6QAAAA.jpeg",
+      "truth": "sheep",
+      "label": "sheep",
+      "top_k": [
+        {
+          "label": "sheep",
+          "score": 0.8890120983123779
+        },
+        {
+          "label": "cow",
+          "score": 0.07638649642467499
+        },
+        {
+          "label": "horse",
+          "score": 0.012919846922159195
+        },
+        {
+          "label": "chicken",
+          "score": 0.0065626418218016624
+        },
+        {
+          "label": "elephant",
+          "score": 0.0047018034383654594
+        },
+        {
+          "label": "cat",
+          "score": 0.003911636304110289
+        },
+        {
+          "label": "dog",
+          "score": 0.0027660534251481295
+        },
+        {
+          "label": "spider",
+          "score": 0.0016217711381614208
+        },
+        {
+          "label": "squirrel",
+          "score": 0.0013250726042315364
+        },
+        {
+          "label": "butterfly",
+          "score": 0.0007926251273602247
+        }
+      ],
+      "elapsed_ms": 30.90840000368189
+    },
+    {
+      "path": "data/raw/raw-img/ragno/OIP-VSzTAiASrq9nl6xD7Zd9XwHaHa.jpeg",
+      "truth": "spider",
+      "label": "spider",
+      "top_k": [
+        {
+          "label": "spider",
+          "score": 0.9958570599555969
+        },
+        {
+          "label": "butterfly",
+          "score": 0.0019569327123463154
+        },
+        {
+          "label": "chicken",
+          "score": 0.000625611690338701
+        },
+        {
+          "label": "elephant",
+          "score": 0.0003378422115929425
+        },
+        {
+          "label": "dog",
+          "score": 0.00032121280673891306
+        },
+        {
+          "label": "sheep",
+          "score": 0.0002104565064655617
+        },
+        {
+          "label": "horse",
+          "score": 0.00020166921603959054
+        },
+        {
+          "label": "cow",
+          "score": 0.00018392966012470424
+        },
+        {
+          "label": "cat",
+          "score": 0.00017293264681939036
+        },
+        {
+          "label": "squirrel",
+          "score": 0.00013240062980912626
+        }
+      ],
+      "elapsed_ms": 21.1946000054013
+    },
+    {
+      "path": "data/raw/raw-img/scoiattolo/OIP-khK6A9fi1PjsO54Jp7xxvgAAAA.jpeg",
+      "truth": "squirrel",
+      "label": "squirrel",
+      "top_k": [
+        {
+          "label": "squirrel",
+          "score": 0.9938539266586304
+        },
+        {
+          "label": "butterfly",
+          "score": 0.0017604337772354484
+        },
+        {
+          "label": "spider",
+          "score": 0.0011023397091776133
+        },
+        {
+          "label": "sheep",
+          "score": 0.0008533201762475073
+        },
+        {
+          "label": "chicken",
+          "score": 0.00074564985698089
+        },
+        {
+          "label": "cat",
+          "score": 0.0006960608880035579
+        },
+        {
+          "label": "dog",
+          "score": 0.0003120624751318246
+        },
+        {
+          "label": "cow",
+          "score": 0.00025577290216460824
+        },
+        {
+          "label": "horse",
+          "score": 0.00021621627092827111
+        },
+        {
+          "label": "elephant",
+          "score": 0.00020421417139004916
+        }
+      ],
+      "elapsed_ms": 21.832500002346933
+    }
+  ],
+  "limitations": "Automated backend/contract checks; no browser visual inspection or human peer oral review. Pilot subset only."
+}

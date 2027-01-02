@@ -1,0 +1,23 @@
+{
+  "run_id": "T1",
+  "seed": 42,
+  "manifest": "data/metadata/manifest.csv",
+  "class_mapping": "data/metadata/class_mapping.json",
+  "backbone": "mobilenet_v2",
+  "weights": "IMAGENET1K_V2",
+  "freeze_backbone": true,
+  "image_size": 224,
+  "short_edge": 232,
+  "lbp_points": 8,
+  "lbp_grid": 4,
+  "num_classes": 10,
+  "epochs": 10,
+  "batch_size": 32,
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "policy": "P1",
+  "lbp_radii": [],
+  "device": "cuda",
+  "train_per_class": 100,
+  "validation_per_class": 20
+}

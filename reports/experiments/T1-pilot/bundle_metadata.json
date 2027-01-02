@@ -1,0 +1,92 @@
+{
+  "format_version": 1,
+  "model_role": "T1-pilot",
+  "architecture": "mobilenet_v2",
+  "weights_id": "IMAGENET1K_V2",
+  "feature_dim": 1280,
+  "num_classes": 10,
+  "policy": "P1",
+  "normalization": {
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "class_mapping": [
+    {
+      "class_id": 0,
+      "source_folder": "farfalla",
+      "label": "butterfly",
+      "label_vi": "Bướm"
+    },
+    {
+      "class_id": 1,
+      "source_folder": "gatto",
+      "label": "cat",
+      "label_vi": "Mèo"
+    },
+    {
+      "class_id": 2,
+      "source_folder": "gallina",
+      "label": "chicken",
+      "label_vi": "Gà"
+    },
+    {
+      "class_id": 3,
+      "source_folder": "mucca",
+      "label": "cow",
+      "label_vi": "Bò"
+    },
+    {
+      "class_id": 4,
+      "source_folder": "cane",
+      "label": "dog",
+      "label_vi": "Chó"
+    },
+    {
+      "class_id": 5,
+      "source_folder": "elefante",
+      "label": "elephant",
+      "label_vi": "Voi"
+    },
+    {
+      "class_id": 6,
+      "source_folder": "cavallo",
+      "label": "horse",
+      "label_vi": "Ngựa"
+    },
+    {
+      "class_id": 7,
+      "source_folder": "pecora",
+      "label": "sheep",
+      "label_vi": "Cừu"
+    },
+    {
+      "class_id": 8,
+      "source_folder": "ragno",
+      "label": "spider",
+      "label_vi": "Nhện"
+    },
+    {
+      "class_id": 9,
+      "source_folder": "scoiattolo",
+      "label": "squirrel",
+      "label_vi": "Sóc"
+    }
+  ],
+  "preprocessing_sha256": "595a4fa21caad9e43efe007a54fe7db616b71b50eef4afaaa8b3b5eeb4608476",
+  "manifest_sha256": "8eaf724c1d5a869ea4fbc790dc327ba4d348c3e50ee4cd70704a1b169efecba2",
+  "mapping_sha256": "6dd7867c2b0baf94a291e7511043a96823490ff932674d278c854c748b0e3404",
+  "best_epoch": 10,
+  "selection_metric": "minimum_validation_cross_entropy",
+  "train_samples": 1000,
+  "validation_samples": 200,
+  "seed": 42,
+  "source_weights_url": "https://download.pytorch.org/models/mobilenet_v2-7ebf99e0.pth"
+}

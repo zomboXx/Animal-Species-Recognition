@@ -1,0 +1,4 @@
+# Verified Windows Python 3.12 / GTX 1650 pair. Base dependencies remain separate.
+--index-url https://download.pytorch.org/whl/cu124
+torch==2.6.0
+torchvision==0.21.0

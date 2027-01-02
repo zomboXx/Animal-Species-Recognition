@@ -1,0 +1,22 @@
+{
+  "source_sha256": {
+    "src/animallens/cnn.py": "352fbda57721a43aa2da898de2782e60662d271e6008d8fa936ea21b8fb8c0d7",
+    "src/animallens/inference.py": "c5c1b108565b414bc7ac3d6be1c03040643b8ebba74a328f6452d1add7dfa13d",
+    "src/animallens/preprocessing.py": "595a4fa21caad9e43efe007a54fe7db616b71b50eef4afaaa8b3b5eeb4608476",
+    "scripts/train_cnn.py": "6ab4448c19cc6fb2b89c8032d262c48c3cca0682232492ad387bf64f10a61eda",
+    "configs/experiments.toml": "112e3b535ec678b494535bbf5bedd8d6c5480076b8e9854abf2d9f06a819d733"
+  },
+  "bundle_sha256": "14fb5eb5583986165ae38ad5c5ed4d03c1235ef2f5d7e4ff5fc4d46bdf10a4f3",
+  "preprocessing_source": "PR #4 c56d699a0dd514be502a3b3e6160ec880d321e2d",
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "torch": "2.6.0+cu124",
+    "torchvision": "0.21.0+cu124",
+    "device": "cuda",
+    "cuda_runtime": "12.4",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce GTX 1650",
+    "vram_bytes": 4294639616
+  },
+  "limitations": "Balanced pilot subset only; no test evaluation, no T0/T2/T3 comparison, no peer oral acceptance."
+}
