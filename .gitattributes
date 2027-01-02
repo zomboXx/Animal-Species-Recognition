@@ -1,0 +1,2 @@
+# Source fingerprints in model bundles must survive Windows/Linux checkouts.
+*.py text eol=lf

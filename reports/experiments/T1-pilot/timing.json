@@ -1,0 +1,11 @@
+{
+  "started_at_utc": "2027-01-01T20:14:51.521370+00:00",
+  "finished_at_utc": "2027-01-01T20:15:15.680526+00:00",
+  "feature_extraction_seconds": {
+    "train": 18.97717399999965,
+    "validation": 3.2184651999996277
+  },
+  "head_training_seconds": 0.7389552999957232,
+  "total_machine_runtime_seconds": 24.157106300001033,
+  "test_images_decoded": 0
+}

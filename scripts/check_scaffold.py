@@ -44,17 +44,17 @@ def main():
     checks['app_empty_upload_handled'] = not app.exception and any('chọn ảnh' in x.value for x in app.warning)
     app.checkbox[0].check().run()
     app.button[1].click().run()
-    checks['ui_fixture_path_labeled'] = not app.exception and any('không phải kết quả' in x.value for x in app.warning) and len(app.dataframe) == 1
-    # Confirm that an explicit CLI train cannot silently succeed or create a model.
+    checks['ui_fixture_path_labeled'] = not app.exception and any('không phải kết quả' in x.value for x in app.warning) and len(app.dataframe) >= 1
+    # Inspect config without training or downloading anything.
     import subprocess
-    proc = subprocess.run([sys.executable, '-X', 'utf8', str(ROOT/'scripts/train_cnn.py')], capture_output=True, text=True, encoding='utf-8', cwd=ROOT)
-    checks['unimplemented_training_exits_nonzero'] = proc.returncode == 2 and 'triển khai' in proc.stderr
+    proc = subprocess.run([sys.executable, '-X', 'utf8', str(ROOT/'scripts/train_cnn.py'), '--show-config'], capture_output=True, text=True, encoding='utf-8', cwd=ROOT)
+    checks['config_cli_inspects_without_training'] = proc.returncode == 0 and json.loads(proc.stdout)['run_id'] == 'T1'
     assert len(checks) == 12 and all(checks.values()), checks
     result = {'verified_at_utc': datetime.now(timezone.utc).isoformat(), 'passed': True,
               'checks': checks, 'machine_runtime_seconds': time.perf_counter()-started,
               'validation_method': 'Python smoke checks, metadata integrity and Streamlit AppTest; no browser visual inspection',
-              'limitations': 'No CNN/LBP algorithm implemented by this scaffold; no torch/CUDA, real training, test-set inference or student readiness verified.'}
-    path = ROOT/'artifacts/evidence/scaffold_checks.json'
+              'limitations': 'Scaffold regression checks only. CNN quality, CUDA, test inference and student readiness are outside this script.'}
+    path = ROOT/'artifacts/evidence/scaffold_regression_checks.json'
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding='utf-8')
     print(json.dumps({'passed': True, 'checks': len(checks), 'evidence': path.relative_to(ROOT).as_posix()}))

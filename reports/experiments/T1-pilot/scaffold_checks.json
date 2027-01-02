@@ -1,0 +1,21 @@
+{
+  "verified_at_utc": "2027-01-01T20:17:22.540620+00:00",
+  "passed": true,
+  "checks": {
+    "normal_mode_no_fabricated_prediction": true,
+    "fixture_explicitly_identified": true,
+    "rejects_unavailable_with_label": true,
+    "rejects_percentage_as_ratio": true,
+    "four_configs_share_fixed_protocol": true,
+    "manifest_v2_counts": true,
+    "ten_labels_match_mapping": true,
+    "no_path_checksum_group_cross_split": true,
+    "app_initializes_without_torch_or_model": true,
+    "app_empty_upload_handled": true,
+    "ui_fixture_path_labeled": true,
+    "config_cli_inspects_without_training": true
+  },
+  "machine_runtime_seconds": 1.885883199996897,
+  "validation_method": "Python smoke checks, metadata integrity and Streamlit AppTest; no browser visual inspection",
+  "limitations": "Scaffold regression checks only. CNN quality, CUDA, test inference and student readiness are outside this script."
+}
